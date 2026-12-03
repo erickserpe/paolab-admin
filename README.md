@@ -36,7 +36,6 @@ O **PaoLab** nasceu como um app mobile (React Native + Expo) para padeiros artes
 7. **Módulo 10 — Integridade e integração:** factories e seeder com dados realistas, busca isolada no Model (`scopeBusca`) com testes unitários e um serviço (`EstatisticasPadaria`) injetado no controller do dashboard por injeção de dependências. → `database/factories/`, `tests/Unit/`, `app/Services/`
 8. **Módulo 11 — Autorização com Policies e testes de feature:** `FarinhaPolicy`, `FermentacaoPolicy` (incluindo a regra `avaliar`), `AvaliacaoSensorialPolicy` e `UserPolicy`, aplicadas em controllers, Form Requests e views; testes de feature cobrindo as regras. → `app/Policies/`, `tests/Feature/`
 9. **Módulo 12 — Upload de arquivos:** foto da fornada salva no disco `public`, troca de foto apagando o arquivo antigo, remoção da foto e exclusão do arquivo junto com a fornada; testado com `Storage::fake`. → `FermentacaoController`
-10. **Módulo 14 — Pipeline de CI com GitHub Actions:** workflow que instala as dependências e roda a suíte de testes a cada push/PR. → `.github/workflows/tests.yml`
 
 ## Como rodar localmente
 
