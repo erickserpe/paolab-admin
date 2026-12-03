@@ -20,9 +20,9 @@ O **PaoLab** nasceu como um app mobile (React Native + Expo) para padeiros artes
 
 **Perfis de acesso**
 
-| Perfil  | Pode |
-| ------- | ---- |
-| padeiro | registrar, editar e excluir **as próprias** fornadas; avaliar fornadas dos outros; consultar farinhas |
+| Perfil  | Pode                                                                                                               |
+| ------- | ------------------------------------------------------------------------------------------------------------------ |
+| padeiro | registrar, editar e excluir **as próprias** fornadas; avaliar fornadas dos outros; consultar farinhas              |
 | admin   | tudo o que o padeiro faz, mais: CRUD de farinhas, editar/excluir qualquer fornada ou avaliação, gerenciar usuários |
 
 ## Módulos da disciplina aplicados
@@ -95,4 +95,4 @@ A pasta [`docs/`](./docs/artefatos.md) tem a modelagem do banco (DER), os requis
 
 ## Vídeo de apresentação
 
-▶️ _(cole aqui o link do vídeo)_
+https://youtu.be/xbycjzhWdlA?si=7kaOHUFifP2HMBkz
