@@ -27,15 +27,23 @@ O **PaoLab** nasceu como um app mobile (React Native + Expo) para padeiros artes
 
 ## Módulos da disciplina aplicados
 
-1. **Módulo 04 — Roteamento e ciclo de vida da request:** grupos de rotas com middleware `guest` e `auth`, rotas `resource` com parâmetro renomeado (`fermentacoes` → `{fermentacao}`), rotas aninhadas (`/fermentacoes/{fermentacao}/avaliacoes`), rotas nomeadas e `throttle` no login. → `routes/web.php`
-2. **Módulo 05 — Views com Blade:** layout como componente (`<x-layouts.app>`), componentes anônimos reaproveitáveis (`x-campo`, `x-botao`, `x-nav-link`, `x-estrelas`, `x-cartao-numero`, `x-flash`), formulários parciais com `@include`, `@forelse`, `@can`. → `resources/views/`
-3. **Módulo 06 — Estilização com TailwindCSS:** Tailwind v4 via Vite com tema próprio (`@theme`) herdado do design system do PaoLab mobile (cores de “casca”, “miolo” e “fermento”; fontes Fraunces e JetBrains Mono). → `resources/css/app.css`
-4. **Módulo 07 — Forms e validação de requisições:** Form Requests (`FarinhaRequest`, `FermentacaoRequest`, `AvaliacaoSensorialRequest`) com regras, mensagens e nomes de campos em português, `old()` e `@error` nas views. → `app/Http/Requests/`
-5. **Módulo 08 — Autenticação de usuários:** login, cadastro e logout implementados à mão (sem starter kit) com `Auth::attempt`, regeneração de sessão, “lembrar de mim” e papéis `admin`/`padeiro`. → `app/Http/Controllers/Auth/`
-6. **Módulo 09 — Migrações e relacionamentos:** migrations com chaves estrangeiras (`cascadeOnDelete`, `restrictOnDelete`), índice único composto e relacionamentos Eloquent `hasMany`/`belongsTo` entre usuários, farinhas, fermentações e avaliações. → `database/migrations/`, `app/Models/`
-7. **Módulo 10 — Integridade e integração:** factories e seeder com dados realistas, busca isolada no Model (`scopeBusca`) com testes unitários e um serviço (`EstatisticasPadaria`) injetado no controller do dashboard por injeção de dependências. → `database/factories/`, `tests/Unit/`, `app/Services/`
-8. **Módulo 11 — Autorização com Policies e testes de feature:** `FarinhaPolicy`, `FermentacaoPolicy` (incluindo a regra `avaliar`), `AvaliacaoSensorialPolicy` e `UserPolicy`, aplicadas em controllers, Form Requests e views; testes de feature cobrindo as regras. → `app/Policies/`, `tests/Feature/`
-9. **Módulo 12 — Upload de arquivos:** foto da fornada salva no disco `public`, troca de foto apagando o arquivo antigo, remoção da foto e exclusão do arquivo junto com a fornada; testado com `Storage::fake`. → `FermentacaoController`
+Ao longo do desenvolvimento, **10 módulos** acabaram se encaixando na proposta do PaoLab. Como o vídeo tem no máximo 10 minutos, ele apresenta em detalhe os **5 módulos mais importantes** para o funcionamento da aplicação, nesta ordem:
+
+### Apresentados no vídeo
+
+1. **Módulo 07 — Forms e validação de requisições:** Form Requests (`FarinhaRequest`, `FermentacaoRequest`, `AvaliacaoSensorialRequest`) com regras, mensagens e nomes de campos em português, `authorize()` integrado às policies, `old()` e `@error` nas views. → `app/Http/Requests/`
+2. **Módulo 08 — Autenticação de usuários:** login, cadastro e logout implementados à mão (sem starter kit) com `Auth::attempt`, “lembrar de mim”, regeneração de sessão, `throttle` no login e papéis `admin`/`padeiro`. → `app/Http/Controllers/Auth/`
+3. **Módulo 09 — Migrações e relacionamentos:** migrations com chaves estrangeiras (`cascadeOnDelete`, `restrictOnDelete`), índice único composto e relacionamentos Eloquent `hasMany`/`belongsTo` entre usuários, farinhas, fermentações e avaliações. → `database/migrations/`, `app/Models/`
+4. **Módulo 11 — Autorização com Policies e testes de feature:** `FarinhaPolicy`, `FermentacaoPolicy` (com a regra própria `avaliar`), `AvaliacaoSensorialPolicy` e `UserPolicy`, aplicadas em controllers, Form Requests e views; 24 testes cobrindo as regras. → `app/Policies/`, `tests/`
+5. **Módulo 12 — Upload de arquivos:** foto da fornada salva no disco `public`, troca de foto apagando o arquivo antigo, remoção da foto e exclusão do arquivo junto com a fornada; testado com `Storage::fake`. → `app/Http/Controllers/FermentacaoController.php`
+
+### Outros módulos aplicados no projeto
+
+- **Módulo 04 — Roteamento:** grupos de rotas com middleware `guest` e `auth`, rotas `resource` com parâmetro renomeado (`fermentacoes` → `{fermentacao}`), rotas aninhadas e nomeadas. → `routes/web.php`
+- **Módulo 05 — Views com Blade:** layout como componente (`<x-layouts.app>`), componentes anônimos reaproveitáveis (`x-campo`, `x-botao`, `x-nav-link`, `x-estrelas`, `x-cartao-numero`, `x-flash`) e formulários parciais com `@include`. → `resources/views/`
+- **Módulo 06 — TailwindCSS:** Tailwind v4 via Vite com tema próprio (`@theme`) herdado do design system do PaoLab mobile (cores “casca”, “miolo” e “fermento”; fontes Fraunces e JetBrains Mono). → `resources/css/app.css`
+- **Módulo 10 — Integridade e integração:** factories e seeder com dados realistas, busca isolada no Model (`scopeBusca`) com testes unitários e serviço `EstatisticasPadaria` injetado no controller do dashboard. → `database/`, `tests/Unit/`, `app/Services/`
+- **Módulo 14 — CI com GitHub Actions:** workflow que instala as dependências (PHP 8.4) e roda a suíte de testes a cada push e pull request. → `.github/workflows/tests.yml`
 
 ## Como rodar localmente
 
