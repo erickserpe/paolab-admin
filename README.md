@@ -40,7 +40,7 @@ O **PaoLab** nasceu como um app mobile (React Native + Expo) para padeiros artes
 
 ## Como rodar localmente
 
-Requisitos: **PHP 8.3+** (com `pdo_sqlite`, `mbstring`, `fileinfo`, `gd`), **Composer** e, opcionalmente, **Node 20+**.
+Requisitos: **PHP 8.4+** (com `pdo_sqlite`, `mbstring`, `fileinfo`, `gd`), **Composer** e, opcionalmente, **Node 20+**.
 
 ```bash
 git clone https://github.com/erickserpe/paolab-admin.git
@@ -77,7 +77,7 @@ O projeto usa SQLite por padrão. As variáveis de ambiente estão em `.env.exam
 
 ## Stack
 
-Laravel 13 · PHP 8.3 · Blade · TailwindCSS 4 · Eloquent/SQLite · PHPUnit · GitHub Actions
+Laravel 13 · PHP 8.4 · Blade · TailwindCSS 4 · Eloquent/SQLite · PHPUnit · GitHub Actions
 
 ## Artefatos de engenharia de software
 
